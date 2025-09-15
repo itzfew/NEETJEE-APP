@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">NEETJEE Prep</string>
+    <!-- Welcome message -->
+    <string name="hello_world">Welcome to NEETJEE Prep</string>
+    <!-- FontAwesome icons -->
+    <string name="fa_bars">\uF0C9</string>
+    <string name="fa_home">\uF015</string>
+    <string name="fa_stethoscope">\uF0F1</string>
+    <string name="fa_graduation_cap">\uF19D</string>
+    <string name="fa_envelope">\uF0E0</string>
+    <string name="fa_book">\uF02D</string>
+    <string name="fa_telegram">\uF2C6</string>
+    <string name="fa_user">\uF007</string>
+    <string name="fa_book_open">\uF518</string>
+    <string name="fa_file_alt">\uF15C</string>
+    <string name="fa_question_circle">\uF059</string>
+    <string name="fa_calendar_alt">\uF073</string>
+    <string name="fa_search">\uF002</string>
+    <string name="fa_clock">\uF017</string>
+    <string name="fa_chevron_right">\uF054</string>
+    <string name="fa_bookmark">\uF02E</string>
+    <string name="fa_bookmark_o">\uF097</string>
+    <string name="fa_dna">\uF471</string>
+    <string name="fa_atom">\uF5D2</string>
+    <!-- Contact page strings -->
+    <string name="contact_title">Contact Us</string>
+    <string name="contact_email">Email: itzme.eduhub.contact@gmail.com</string>
+    <string name="contact_telegram">Telegram: @itzfew</string>
+    <string name="email_button_text">\uF0E0 Send Email</string>
+    <string name="telegram_button_text">\uF2C6 Join Telegram</string>
+    <string name="feedback_hint">Enter your feedback</string>
+    <string name="feedback_button_text">Send Feedback</string>
+    <!-- Navigation item labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_neet">NEET</string>
+    <string name="nav_jee">JEE</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+</resources>

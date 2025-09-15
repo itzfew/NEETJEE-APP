@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main background for app and bottom menu -->
+    <color name="background_main">#F7F8FA</color>
+    <!-- Navigation drawer background -->
+    <color name="drawer_background">#FFFFFF</color>
+    <!-- Drawer header background -->
+    <color name="drawer_header_background">#3F51B5</color>
+    <!-- Drawer item default background -->
+    <color name="drawer_item_background">#FFFFFF</color>
+    <!-- Drawer item selected background -->
+    <color name="drawer_item_selected">#D1C4E9</color>
+    <!-- Drawer divider color -->
+    <color name="drawer_divider">#DDDDDD</color>
+    <!-- Primary text color -->
+    <color name="text_primary">#333333</color>
+    <!-- Secondary text color -->
+    <color name="text_secondary">#777777</color>
+    <!-- Action bar background -->
+    <color name="action_bar_background">#FFFFFF</color>
+    <!-- Bottom menu background -->
+    <color name="bottom_menu_background">#FFFFFF</color>
+    <!-- Button default background -->
+    <color name="button_background">#F5F5F5</color>
+    <!-- Button pressed state background -->
+    <color name="button_pressed">#D1C4E9</color>
+    <!-- Contact card background -->
+    <color name="contact_card_background">#F5F5F5</color>
+    <!-- White color -->
+    <color name="white">#FFFFFF</color>
+    <!-- Primary color for highlights and active states -->
+    <color name="colorPrimary">#5C6BC0</color>
+    <!-- Darker primary color -->
+    <color name="colorPrimaryDark">#303F9F</color>
+    <!-- Accent color for buttons and highlights -->
+    <color name="colorAccent">#FF7043</color>
+    <!-- Card background (note: ensure @drawable/card_background exists) -->
+    <color name="card_background">#FFFFFF</color>
+    <!-- Card divider color -->
+    <color name="card_divider">#1F000000</color>
+    <!-- NEET card gradient start -->
+    <color name="neet_card_bg">#E8F5E9</color>
+    <!-- NEET card gradient end -->
+    <color name="neet_card_bg_end">#C8E6C9</color>
+    <!-- JEE card gradient start -->
+    <color name="jee_card_bg">#E3F2FD</color>
+    <!-- JEE card gradient end -->
+    <color name="jee_card_bg_end">#BBDEFB</color>
+    <!-- NEET category background -->
+    <color name="neet_category_bg">#4CAF50</color>
+    <!-- JEE category background -->
+    <color name="jee_category_bg">#2196F3</color>
+    <!-- Stats section background -->
+    <color name="stats_background">#F7F8FA</color>
+    <!-- Calendar highlight color -->
+    <color name="calendar_color">#AB47BC</color>
+    <!-- NEET icon background -->
+    <color name="neet_icon_bg">#4CAF5033</color>
+    <!-- JEE icon background -->
+    <color name="jee_icon_bg">#2196F333</color>
+</resources>

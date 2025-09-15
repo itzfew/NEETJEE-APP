@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/neet_card_bg"
+        android:endColor="@color/neet_card_bg_end"
+        android:angle="135" />
+    <corners android:radius="12dp" />
+</shape>
